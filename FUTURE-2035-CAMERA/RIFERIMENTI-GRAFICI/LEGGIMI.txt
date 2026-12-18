@@ -1,0 +1,16 @@
+CARTELLA RIFERIMENTI GRAFICI FUTURE 2035
+
+Questa cartella contiene le immagini di riferimento per il restyling grafico della fotocamera intelligente FIM APP.
+
+Le immagini devono essere utilizzate esclusivamente come riferimento visivo.
+
+REGOLE OBBLIGATORIE:
+
+- Riprodurre fedelmente lo stile grafico FUTURE 2035.
+- Mantenere invariati tutti i comandi e le loro posizioni attuali nel codice Android.
+- Non modificare le funzionalità della fotocamera.
+- Non modificare backend, Firebase, Gemini, database o navigazione.
+- Non sostituire il layout reale dell'app con quello delle immagini.
+- Utilizzare le fotografie per riprodurre colori, materiali, effetti 3D, vetro, illuminazione e animazioni.
+
+Le immagini sono riferimenti grafici per Claude e non autorizzano modifiche alle funzionalità dell'app.
